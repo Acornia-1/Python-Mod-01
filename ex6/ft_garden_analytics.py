@@ -88,7 +88,7 @@ class Flower(Plant):
 
 class Seed(Flower):
     def __init__(self, name: str, height: float, age: int, color: str,
-                 seeds: int = 42, rate: float = 0.8):
+                 seeds: int = 42, rate: float = 0.8) -> None:
         super().__init__(name, height, age, color, rate)
         self._potential_seeds: int = seeds
         self._seeds: int = 0
@@ -113,7 +113,7 @@ class Tree(Plant):
         self._stats._shade_calls += 1
         print(
             f"Tree {self.name} now produces a shade of "
-            f"{self._height}cm long and {self._trunk_diameter}cm wide,"
+            f"{self._height}cm long and {self._trunk_diameter}cm wide"
         )
 
     def show(self) -> None:

@@ -32,7 +32,7 @@ class Plant:
 
     def set_age(self, age: int) -> None:
         if age < 0:
-            print(f"{self.name}, Error, age can't be negative")
+            print(f"{self.name}: Error, age can't be negative")
             print("Age update rejected")
             return
         self._age = int(age)
@@ -51,7 +51,7 @@ class Plant:
 def ft_garden_security() -> None:
     print("=== Garden Security System ===")
     rose = Plant("Rose", 15.0, 10)
-    print("Plant created ", end="")
+    print("Plant created: ", end="")
     rose.show()
     print()
     rose.set_height(25)

@@ -25,7 +25,7 @@ class Plant:
 
     def set_age(self, age: int) -> None:
         if age < 0:
-            print(f"{self.name}: Error, age can¡t be negative")
+            print(f"{self.name}: Error, age can't be negative")
             print("Age update rejected")
         else:
             self._age = age
@@ -95,7 +95,7 @@ class Vegetable(Plant):
         print(f"Nutritional value: {self.nutritional_value}")
 
 
-def ft_garden_type() -> None:
+def ft_garden_types() -> None:
     print("=== Garden Plant Types ===")
     print("=== Flower")
     rose = Flower("Rose", 15.0, 10, "red")
@@ -121,4 +121,4 @@ def ft_garden_type() -> None:
 
 
 if __name__ == "__main__":
-    ft_garden_type()
+    ft_garden_types()
